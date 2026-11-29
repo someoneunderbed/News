@@ -5,7 +5,7 @@
     <link>https://civic.am/last-news</link>
     <description>Cleaned RSS feed updated from Civic.am.</description>
     <language>hy</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:09:43 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:18:11 -0000</lastBuildDate>
     <image>
       <url>https://civic.am/assets/img/logo.svg</url>
       <title>Civic.am</title>
@@ -17,7 +17,7 @@
       <description>Վերջին լուրեր - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/last-news</guid>
       <enclosure url="https://civic.am/media/2024/06/04/54e0b527ad56ef4fc6dbee0929416a08173e97a2.svg" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 01:09:43 -0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:18:11 -0000</pubDate>
     </item>
     <item>
       <title>Քաղաքականություն</title>
@@ -25,7 +25,7 @@
       <description>Քաղաքականություն - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/politics</guid>
       <enclosure url="https://civic.am/media/2024/06/04/ee9d67f3bae2933126d54f7ed12f02ac869e2746.svg" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 01:07:43 -0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:16:11 -0000</pubDate>
     </item>
     <item>
       <title>Տնտեսություն</title>
@@ -33,7 +33,7 @@
       <description>Տնտեսություն - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/economy</guid>
       <enclosure url="https://civic.am/media/2024/06/04/6250050b286fb0f4d5ca02a2960ff947fae23145.svg" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 01:05:43 -0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:14:11 -0000</pubDate>
     </item>
     <item>
       <title>Հասարակություն</title>
@@ -41,7 +41,7 @@
       <description>Հասարակություն - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/society</guid>
       <enclosure url="https://civic.am/media/2024/06/04/a8c5d5498c6320597fb01c9cdf47748c74e9f67c.svg" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 01:03:43 -0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:12:11 -0000</pubDate>
     </item>
     <item>
       <title>Պաշտոնական</title>
@@ -49,7 +49,7 @@
       <description>Պաշտոնական - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/official</guid>
       <enclosure url="https://civic.am/media/2024/06/04/aba87cc2532bd0ceeaa3ca740a996a96c8d862c2.svg" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 01:01:43 -0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:10:11 -0000</pubDate>
     </item>
     <item>
       <title>Հաղորդաշարեր</title>
@@ -57,7 +57,23 @@
       <description>Հաղորդաշարեր - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/broadcasts</guid>
       <enclosure url="https://civic.am/media/2024/06/04/2fe324aae22ec12dd2a977f3395175029028444a.svg" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 00:59:43 -0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:08:11 -0000</pubDate>
+    </item>
+    <item>
+      <title>ՔաղաքականությունՍևանցին ուզում է փոխել ու զարգացնել համայնքը, ստացվելու է. ՔՊ թեկնածու Սուրեն Գրիգորյան</title>
+      <link>https://civic.am/news/126581</link>
+      <description>ՔաղաքականությունՍևանցին ուզում է փոխել ու զարգացնել համայնքը, ստացվելու է. ՔՊ թեկնածու Սուրեն Գրիգորյան - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/news/126581</guid>
+      <enclosure url="https://civic.am/thumbs/108x108/2026/11/29/0955b8944f13d902da1a08a4a555bd4051a1d82a.webp" length="1000000" type="image/jpeg" />
+      <pubDate>Sun, 29 Nov 2026 09:06:11 -0000</pubDate>
+    </item>
+    <item>
+      <title>ՔաղաքականությունՄեր շանսերը բարձր եմ գնահատում. դրամատիկ զարգացումները բացառում եմ. Նոյեմբերյանի ՔՊ թեկնածու</title>
+      <link>https://civic.am/news/126575</link>
+      <description>ՔաղաքականությունՄեր շանսերը բարձր եմ գնահատում. դրամատիկ զարգացումները բացառում եմ. Նոյեմբերյանի ՔՊ թեկնածու - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/news/126575</guid>
+      <enclosure url="https://civic.am/thumbs/108x108/2026/11/29/c495e4a3e0986c5a477f378922ae9b06cecdb35f.jpg" length="1000000" type="image/jpeg" />
+      <pubDate>Sun, 29 Nov 2026 09:04:11 -0000</pubDate>
     </item>
     <item>
       <title>ՔաղաքականությունԽորհրդարանական ընդդիմությունը կքվեարկի հանրաքվեի օգտին. վարչապետը հարցազրույց է տվել</title>
@@ -65,7 +81,7 @@
       <description>ՔաղաքականությունԽորհրդարանական ընդդիմությունը կքվեարկի հանրաքվեի օգտին. վարչապետը հարցազրույց է տվել - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/news/126569</guid>
       <enclosure url="https://civic.am/thumbs/108x108/2026/11/29/2537c84bb847178c502314d94280fe364e7d90d3.jpeg" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 00:57:43 -0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:02:11 -0000</pubDate>
     </item>
     <item>
       <title>ՔաղաքականությունՏիգրան Ավինյանի կադրային փոփոխություններն ընթանում են «վերից վար» սկզբունքով</title>
@@ -73,103 +89,86 @@
       <description>ՔաղաքականությունՏիգրան Ավինյանի կադրային փոփոխություններն ընթանում են «վերից վար» սկզբունքով - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/news/126568</guid>
       <enclosure url="https://civic.am/thumbs/108x108/2026/11/28/e300c9c24e1af66f3308f16a9989681072d6a944.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 00:55:43 -0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:00:11 -0000</pubDate>
     </item>
     <item>
-      <title>ԻրավունքՊաշտպանության նախկին նախարարի ու նրա ընտանիքի անդամների ապօրինի գույքի գործով հայց է ներկայացվել դատարան</title>
-      <link>https://civic.am/news/126506</link>
-      <description>ԻրավունքՊաշտպանության նախկին նախարարի ու նրա ընտանիքի անդամների ապօրինի գույքի գործով հայց է ներկայացվել դատարան - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/126506</guid>
-      <enclosure url="https://civic.am/thumbs/108x108/2026/11/27/34d0eec676f9efe1682d5b88649aeeb7583a8dfd.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 00:53:43 -0000</pubDate>
+      <title>Քաղաքականություն,Վերջին ԼուրերԿԸՀ-ն հրապարակել է Ժամը 11:00-ի դրությամբ ՏԻՄ ընտրությունների մասնակցության արդյունքները</title>
+      <link>https://civic.am/news/126580</link>
+      <description>Քաղաքականություն,Վերջին ԼուրերԿԸՀ-ն հրապարակել է Ժամը 11:00-ի դրությամբ ՏԻՄ ընտրությունների մասնակցության արդյունքները - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/news/126580</guid>
+      <enclosure url="https://civic.am/thumbs/108x108/2026/11/29/2b39dfed58be2ef046c2bb17733aa2fe435a5ab9.webp" length="1000000" type="image/jpeg" />
+      <pubDate>Sun, 29 Nov 2026 08:58:11 -0000</pubDate>
     </item>
     <item>
-      <title>ՔաղաքականությունՎերջապես խորհրդարանական հանրապետությունը իրապես դառնալու է խորհրդարանական․ Ալեքսանյան</title>
-      <link>https://civic.am/news/126489</link>
-      <description>ՔաղաքականությունՎերջապես խորհրդարանական հանրապետությունը իրապես դառնալու է խորհրդարանական․ Ալեքսանյան - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/126489</guid>
-      <enclosure url="https://civic.am/thumbs/108x108/2026/11/27/6c2f49ef307ad07ae80bcd7f405b6df689a7d863.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 00:51:43 -0000</pubDate>
+      <title>ՔաղաքականությունՍևանում ընտրողների ակտիվությունը շատ բարձր է</title>
+      <link>https://civic.am/news/126579</link>
+      <description>ՔաղաքականությունՍևանում ընտրողների ակտիվությունը շատ բարձր է - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/news/126579</guid>
+      <enclosure url="https://civic.am/thumbs/108x108/2026/11/29/0566b55dc7eebda0db9599cfd31380f71c0e38b5.jpg" length="1000000" type="image/jpeg" />
+      <pubDate>Sun, 29 Nov 2026 08:56:11 -0000</pubDate>
     </item>
     <item>
-      <title>ԱշխարհԻլոն Մասկի կարողությունը մեկ օրում աճել է 39.7 միլիարդ դոլարով</title>
-      <link>https://civic.am/news/126558</link>
-      <description>ԱշխարհԻլոն Մասկի կարողությունը մեկ օրում աճել է 39.7 միլիարդ դոլարով - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/126558</guid>
-      <enclosure url="https://civic.am/thumbs/108x108/2026/11/28/5bfc6a68517ed01912a9d57081099cccdf76cc4f.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 00:49:43 -0000</pubDate>
+      <title>Վերջին ԼուրերԼոս Անջելեսում 12 տարվա մեջ ամենաուժեղ երկրաշարժն է գրանցվել</title>
+      <link>https://civic.am/news/126578</link>
+      <description>Վերջին ԼուրերԼոս Անջելեսում 12 տարվա մեջ ամենաուժեղ երկրաշարժն է գրանցվել - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/news/126578</guid>
+      <enclosure url="https://civic.am/thumbs/108x108/2026/11/29/1aa1d1d321d3cea42fb8363620f364af243f663f.jpg" length="1000000" type="image/jpeg" />
+      <pubDate>Sun, 29 Nov 2026 08:54:11 -0000</pubDate>
     </item>
     <item>
-      <title>ՊաշտոնականԳերմանացի պատգամավորների հետ քննարկվել են Հայաստանում ներդրումների ներգրավման, էներգետիկ անվտանգության և TRIPP ծրագրի հարցերը</title>
-      <link>https://civic.am/news/126567</link>
-      <description>ՊաշտոնականԳերմանացի պատգամավորների հետ քննարկվել են Հայաստանում ներդրումների ներգրավման, էներգետիկ անվտանգության և TRIPP ծրագրի հարցերը - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/126567</guid>
-      <enclosure url="https://civic.am/thumbs/108x108/2026/11/28/8cfcff2140b776019de8c5b719acd112e891583a.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 00:47:43 -0000</pubDate>
+      <title>Հայաստան է ներթափանցում նոր ցիկլոն. սպասվում են առատ ձյան տեղումներ</title>
+      <link>https://civic.am/news/126574</link>
+      <description>Հայաստան է ներթափանցում նոր ցիկլոն. սպասվում են առատ ձյան տեղումներ - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/news/126574</guid>
+      <enclosure url="https://civic.am/thumbs/540x362/2026/11/29/c2be6ccbaa40a9e33b8d7b26d59e12ca287fadd1.jpg" length="1000000" type="image/jpeg" />
+      <pubDate>Sun, 29 Nov 2026 08:52:11 -0000</pubDate>
     </item>
     <item>
-      <title>ՀասարակությունՖուտբոլի զարգացման ծրագիրը կկազմվի ակումբների հետ քննարկման արդյունքում. Դենիս Ջորկաեֆ</title>
-      <link>https://civic.am/news/126566</link>
-      <description>ՀասարակությունՖուտբոլի զարգացման ծրագիրը կկազմվի ակումբների հետ քննարկման արդյունքում. Դենիս Ջորկաեֆ - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/126566</guid>
-      <enclosure url="https://civic.am/thumbs/108x108/2026/11/28/dd3601815389544d040f4f422fbc72b737b50069.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 00:45:43 -0000</pubDate>
+      <title>Խոշոր ավտովթար՝ Երևանում․ բախվել են «Opel Vectra»-ն և «Chevrolet Volt»-ը․ կան վիրավորներ</title>
+      <link>https://civic.am/news/126573</link>
+      <description>Խոշոր ավտովթար՝ Երևանում․ բախվել են «Opel Vectra»-ն և «Chevrolet Volt»-ը․ կան վիրավորներ - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/news/126573</guid>
+      <enclosure url="https://civic.am/thumbs/540x362/2026/11/29/045f5c56a03fe577c8650c466ce745fbe0512a97.jpg" length="1000000" type="image/jpeg" />
+      <pubDate>Sun, 29 Nov 2026 08:50:11 -0000</pubDate>
     </item>
     <item>
-      <title>Նիկոլ Փաշինյանը հարցազրույց է տվել Հանրային հեռուստաընկերությանը</title>
-      <link>https://civic.am/news/126565</link>
-      <description>Նիկոլ Փաշինյանը հարցազրույց է տվել Հանրային հեռուստաընկերությանը - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/126565</guid>
-      <enclosure url="https://civic.am/thumbs/540x362/2026/11/28/87ed31ca6070f21efa21972b575511fe91c03015.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 00:43:43 -0000</pubDate>
+      <title>Առաջին անգամ Հայաստանի և Ադրբեջանի պատմության մեջ ունենք մի իրավիճակ, երբ ոչ Հայաստանը, ոչ Ադրբեջանը ոչ մի բան չունեն զիջելու․ Ռուբեն Ռուբինյան</title>
+      <link>https://civic.am/news/126572</link>
+      <description>Առաջին անգամ Հայաստանի և Ադրբեջանի պատմության մեջ ունենք մի իրավիճակ, երբ ոչ Հայաստանը, ոչ Ադրբեջանը ոչ մի բան չունեն զիջելու․ Ռուբեն Ռուբինյան - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/news/126572</guid>
+      <enclosure url="https://civic.am/thumbs/540x362/2026/11/29/b5943eaf7ef8cd609e6e71c705f9957e427ee3e2.png" length="1000000" type="image/jpeg" />
+      <pubDate>Sun, 29 Nov 2026 08:48:11 -0000</pubDate>
     </item>
     <item>
-      <title>Հայաստանում և Սփյուռքում տոնական սեղաններին հատկապես պետք է լինեն հայկական արտադրության ապրանքներ</title>
-      <link>https://civic.am/news/126564</link>
-      <description>Հայաստանում և Սփյուռքում տոնական սեղաններին հատկապես պետք է լինեն հայկական արտադրության ապրանքներ - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/126564</guid>
-      <enclosure url="https://civic.am/thumbs/540x362/2026/11/28/bb22a656ba0e28bda1488b8ee466ac88b04c3a63.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 00:41:43 -0000</pubDate>
+      <title>ARTEMIS ծրագրի շրջանակում ներգրավված երիտասարդները ԿԸՀ-ի հետ իրականացնում են քվեարկության ընթացքի մշտադիտարկում</title>
+      <link>https://civic.am/news/126571</link>
+      <description>ARTEMIS ծրագրի շրջանակում ներգրավված երիտասարդները ԿԸՀ-ի հետ իրականացնում են քվեարկության ընթացքի մշտադիտարկում - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/news/126571</guid>
+      <enclosure url="https://civic.am/thumbs/540x362/2026/11/29/060009604468ee42e94bc8d5156b7aa5c7ee6485.webp" length="1000000" type="image/jpeg" />
+      <pubDate>Sun, 29 Nov 2026 08:46:11 -0000</pubDate>
     </item>
     <item>
-      <title>Շատ ցավալի է․ Կոբախիձեն՝ թուրքական և իսրայելական թիմերի ֆուտբոլային խաղին թուրք երկրպագուների սադրանքի մասին</title>
-      <link>https://civic.am/news/126563</link>
-      <description>Շատ ցավալի է․ Կոբախիձեն՝ թուրքական և իսրայելական թիմերի ֆուտբոլային խաղին թուրք երկրպագուների սադրանքի մասին - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/126563</guid>
-      <enclosure url="https://civic.am/thumbs/540x362/2026/11/28/9a8583e95fbe43d8e6700b79b2d47ca7d862618c.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 00:39:43 -0000</pubDate>
+      <title>ՀՀ տարածքում ավտոճանապարհները հիմնականում անցանելի են</title>
+      <link>https://civic.am/news/126570</link>
+      <description>ՀՀ տարածքում ավտոճանապարհները հիմնականում անցանելի են - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/news/126570</guid>
+      <enclosure url="https://civic.am/thumbs/540x362/2026/11/29/77e914502c14f8835f47bdd62cc0785679666cfc.jpg" length="1000000" type="image/jpeg" />
+      <pubDate>Sun, 29 Nov 2026 08:44:11 -0000</pubDate>
     </item>
     <item>
-      <title>Գերմանիայում այրվել են Rheinmetall-ի շինհրապարակի երեք մեքենաներ</title>
-      <link>https://civic.am/news/126562</link>
-      <description>Գերմանիայում այրվել են Rheinmetall-ի շինհրապարակի երեք մեքենաներ - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/126562</guid>
-      <enclosure url="https://civic.am/thumbs/540x362/2026/11/28/4dffca6f204b5da0bb51d175f5cf751a7622d3b2.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 00:37:43 -0000</pubDate>
+      <title>Այսօր ՏԻՄ ընտրություններ են ՀՀ 12 համայնքներում, որից 10-ում` համամասնական</title>
+      <link>https://civic.am/news/126560</link>
+      <description>Այսօր ՏԻՄ ընտրություններ են ՀՀ 12 համայնքներում, որից 10-ում` համամասնական - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/news/126560</guid>
+      <enclosure url="https://civic.am/thumbs/540x362/2026/11/28/3dfd7f659fdc227e35f2f1912026e21dd6e92a8a.jpg" length="1000000" type="image/jpeg" />
+      <pubDate>Sun, 29 Nov 2026 08:42:11 -0000</pubDate>
     </item>
     <item>
-      <title>Իրանը կոչ է արել Իրաքի իշխանություններին չդառնալ Թրամփի քաղաքականության գործիք</title>
-      <link>https://civic.am/news/126561</link>
-      <description>Իրանը կոչ է արել Իրաքի իշխանություններին չդառնալ Թրամփի քաղաքականության գործիք - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/126561</guid>
-      <enclosure url="https://civic.am/thumbs/540x362/2026/11/28/75c36055db1b40ed8abf63e1f9ccb75e6ef83224.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 00:35:43 -0000</pubDate>
-    </item>
-    <item>
-      <title>ԱՄՆ սենատոր Դեբ Ֆիշերի ամուսինն ինքնասպան է եղել</title>
-      <link>https://civic.am/news/126559</link>
-      <description>ԱՄՆ սենատոր Դեբ Ֆիշերի ամուսինն ինքնասպան է եղել - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/126559</guid>
-      <enclosure url="https://civic.am/thumbs/540x362/2026/11/28/2072f1a1f12f717567bf91ad0a416b882ebdad55.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 00:33:43 -0000</pubDate>
-    </item>
-    <item>
-      <title>Արարատի քրեական ոստիկանները բացահայտել են մեքենայի հրկիզման դեպքը․ երկու անձ ձերբակալվել է</title>
-      <link>https://civic.am/news/126557</link>
-      <description>Արարատի քրեական ոստիկանները բացահայտել են մեքենայի հրկիզման դեպքը․ երկու անձ ձերբակալվել է - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/126557</guid>
-      <enclosure url="https://civic.am/thumbs/540x362/2026/11/28/404317df94489579519fd809d874603d3f2a38da.png" length="1000000" type="image/jpeg" />
-      <pubDate>Sun, 29 Nov 2026 00:31:43 -0000</pubDate>
+      <title>374 44 473 732</title>
+      <link>https://civic.am/tel: +37495456789</link>
+      <description>374 44 473 732 - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/tel: +37495456789</guid>
+      <pubDate>Sun, 29 Nov 2026 08:40:11 -0000</pubDate>
     </item>
   </channel>
 </rss>
