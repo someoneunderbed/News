@@ -5,7 +5,7 @@
     <link>https://radar.am/hy/feed/</link>
     <description>Cleaned RSS feed updated from radar.am.</description>
     <language>hy</language>
-    <lastBuildDate>Sat, 19 Dec 2026 02:35:52 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:00:58 -0000</lastBuildDate>
     <image>
       <url>https://radar.am/static/radar/images/logo-white.4c8b6b003ba3.svg</url>
       <title>radar.am</title>
@@ -16,42 +16,112 @@
       <link>https://radar.am/hy/category/social</link>
       <description>Հասարակություն - Read on radar.am.</description>
       <guid isPermaLink="false">https://radar.am/hy/category/social</guid>
-      <pubDate>Sat, 19 Dec 2026 02:35:52 -0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 09:00:58 -0000</pubDate>
     </item>
     <item>
       <title>Միջազգային</title>
       <link>https://radar.am/hy/category/world</link>
       <description>Միջազգային - Read on radar.am.</description>
       <guid isPermaLink="false">https://radar.am/hy/category/world</guid>
-      <pubDate>Sat, 19 Dec 2026 02:33:52 -0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 08:58:58 -0000</pubDate>
     </item>
     <item>
       <title>Վերլուծություն</title>
       <link>https://radar.am/hy/category/opinion</link>
       <description>Վերլուծություն - Read on radar.am.</description>
       <guid isPermaLink="false">https://radar.am/hy/category/opinion</guid>
-      <pubDate>Sat, 19 Dec 2026 02:31:52 -0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 08:56:58 -0000</pubDate>
     </item>
     <item>
       <title>Հարցազրույց</title>
       <link>https://radar.am/hy/category/interview</link>
       <description>Հարցազրույց - Read on radar.am.</description>
       <guid isPermaLink="false">https://radar.am/hy/category/interview</guid>
-      <pubDate>Sat, 19 Dec 2026 02:29:52 -0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 08:54:58 -0000</pubDate>
     </item>
     <item>
       <title>Գիտություն</title>
       <link>https://radar.am/hy/category/science</link>
       <description>Գիտություն - Read on radar.am.</description>
       <guid isPermaLink="false">https://radar.am/hy/category/science</guid>
-      <pubDate>Sat, 19 Dec 2026 02:27:52 -0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 08:52:58 -0000</pubDate>
     </item>
     <item>
       <title>Ցուցադրել բոլորը</title>
       <link>https://radar.am/hy/category/armenia</link>
       <description>Ցուցադրել բոլորը - Read on radar.am.</description>
       <guid isPermaLink="false">https://radar.am/hy/category/armenia</guid>
-      <pubDate>Sat, 19 Dec 2026 02:25:52 -0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 08:50:58 -0000</pubDate>
+    </item>
+    <item>
+      <title>Հունվարի 1-ից կվերացվի Երևանի «կարմիր գծերում» էլեկտրամոբիլների անվճար կայանման արտոնությունըԱյսօր, 12:54Երևանի ավագանու ՔՊ խմբակցության ղեկավար Արմեն Գալջյանի գրառումը․</title>
+      <link>https://radar.am/hy/news/yerevan-2795356791/</link>
+      <description>Հունվարի 1-ից կվերացվի Երևանի «կարմիր գծերում» էլեկտրամոբիլների անվճար կայանման արտոնությունըԱյսօր, 12:54Երևանի ավագանու ՔՊ խմբակցության ղեկավար Արմեն Գալջյանի գրառումը․ - Read on radar.am.</description>
+      <guid isPermaLink="false">https://radar.am/hy/news/yerevan-2795356791/</guid>
+      <enclosure url="https://media.radar.am/media/articles/images/1219260103f14109cd4931b60068efb901df50.webp" length="1000000" type="image/jpeg" />
+      <pubDate>Sat, 19 Dec 2026 08:48:58 -0000</pubDate>
+    </item>
+    <item>
+      <title>Արգելափակումից դուրս է բերվել 64 տրանսպորտային միջոցԱյսօր, 12:40ՆԳՆ փրկարար ծառայության ստորաբաժանումներն արձագանքել են ստացված ահազանգերին</title>
+      <link>https://radar.am/hy/news/social-2795328472/</link>
+      <description>Արգելափակումից դուրս է բերվել 64 տրանսպորտային միջոցԱյսօր, 12:40ՆԳՆ փրկարար ծառայության ստորաբաժանումներն արձագանքել են ստացված ահազանգերին - Read on radar.am.</description>
+      <guid isPermaLink="false">https://radar.am/hy/news/social-2795328472/</guid>
+      <enclosure url="https://media.radar.am/media/articles/images/121926a7bb802df75640abb92bce0829881802.webp" length="1000000" type="image/jpeg" />
+      <pubDate>Sat, 19 Dec 2026 08:46:58 -0000</pubDate>
+    </item>
+    <item>
+      <title>Այսօր, 12:32Բարձրահարկ շենքի վերելակի հորանում հայտնաբերվել է 20-ամյա տղայի մարմինԳ․ Շամշյանի տեղեկություններով՝ մահացածը Արցախից բռնի տեղահանված էր։</title>
+      <link>https://radar.am/hy/news/social-2795312848/</link>
+      <description>Այսօր, 12:32Բարձրահարկ շենքի վերելակի հորանում հայտնաբերվել է 20-ամյա տղայի մարմինԳ․ Շամշյանի տեղեկություններով՝ մահացածը Արցախից բռնի տեղահանված էր։ - Read on radar.am.</description>
+      <guid isPermaLink="false">https://radar.am/hy/news/social-2795312848/</guid>
+      <enclosure url="https://media.radar.am/media/articles/images/121926a24e3ea29a9743b3875d0b218161fe97.webp" length="1000000" type="image/jpeg" />
+      <pubDate>Sat, 19 Dec 2026 08:44:58 -0000</pubDate>
+    </item>
+    <item>
+      <title>Այսօր, 11:59Քրեական ենթամշակույթ կրող խմբավորման մասնակիցներ են ձերբակալվել (ՏԵՍԱՆՅՈՒԹ)Այդ մասին հայտնում են ՆԳՆ ոստիկանությունից։</title>
+      <link>https://radar.am/hy/news/social-2795312716/</link>
+      <description>Այսօր, 11:59Քրեական ենթամշակույթ կրող խմբավորման մասնակիցներ են ձերբակալվել (ՏԵՍԱՆՅՈՒԹ)Այդ մասին հայտնում են ՆԳՆ ոստիկանությունից։ - Read on radar.am.</description>
+      <guid isPermaLink="false">https://radar.am/hy/news/social-2795312716/</guid>
+      <enclosure url="https://media.radar.am/media/articles/images/121926c48a75aa794041d8b44d92e77cce9175.webp" length="1000000" type="image/jpeg" />
+      <pubDate>Sat, 19 Dec 2026 08:42:58 -0000</pubDate>
+    </item>
+    <item>
+      <title>Այսօր, 11:28Վարդենյաց լեռնանցքում տեղ-տեղ մերկասառույց էՃանապարհները բաց են</title>
+      <link>https://radar.am/hy/news/social-2795310496/</link>
+      <description>Այսօր, 11:28Վարդենյաց լեռնանցքում տեղ-տեղ մերկասառույց էՃանապարհները բաց են - Read on radar.am.</description>
+      <guid isPermaLink="false">https://radar.am/hy/news/social-2795310496/</guid>
+      <enclosure url="https://media.radar.am/media/articles/images/121926a4ac4f8315154f77a6fa546faf761a71.webp" length="1000000" type="image/jpeg" />
+      <pubDate>Sat, 19 Dec 2026 08:40:58 -0000</pubDate>
+    </item>
+    <item>
+      <title>Այսօր, 10:57Սևան-Մարտունի ավտոճանապարհին մեքենան բախվել հողաթմբերին և կողաշրջվել․ կան վիրավորներՎթարի փաստով քննչական վարչությունում նախաձեռնվել է քրեական վարույթ</title>
+      <link>https://radar.am/hy/news/social-2795328740/</link>
+      <description>Այսօր, 10:57Սևան-Մարտունի ավտոճանապարհին մեքենան բախվել հողաթմբերին և կողաշրջվել․ կան վիրավորներՎթարի փաստով քննչական վարչությունում նախաձեռնվել է քրեական վարույթ - Read on radar.am.</description>
+      <guid isPermaLink="false">https://radar.am/hy/news/social-2795328740/</guid>
+      <enclosure url="https://media.radar.am/media/articles/images/12192638156329c33645c0af2c27c222573ca2.webp" length="1000000" type="image/jpeg" />
+      <pubDate>Sat, 19 Dec 2026 08:38:58 -0000</pubDate>
+    </item>
+    <item>
+      <title>Այսօր, 10:10Թրամփը նախատեսում է հաջորդ տարի հանդիպել Հյուսիսային Կորեայի առաջնորդի հետԱյդ մասին հայտնել է Դոնալդ Թրամփը</title>
+      <link>https://radar.am/hy/news/world-2795312400/</link>
+      <description>Այսօր, 10:10Թրամփը նախատեսում է հաջորդ տարի հանդիպել Հյուսիսային Կորեայի առաջնորդի հետԱյդ մասին հայտնել է Դոնալդ Թրամփը - Read on radar.am.</description>
+      <guid isPermaLink="false">https://radar.am/hy/news/world-2795312400/</guid>
+      <pubDate>Sat, 19 Dec 2026 08:36:58 -0000</pubDate>
+    </item>
+    <item>
+      <title>Այսօր, 9:41Կան փակ և դժվարանցանելի ավտոճանապարհներԳեղարքունիքի, Շիրակի ավտոճանապարհներին տեղ-տեղ առկա է մերկասառույց։</title>
+      <link>https://radar.am/hy/news/social-2795323608/</link>
+      <description>Այսօր, 9:41Կան փակ և դժվարանցանելի ավտոճանապարհներԳեղարքունիքի, Շիրակի ավտոճանապարհներին տեղ-տեղ առկա է մերկասառույց։ - Read on radar.am.</description>
+      <guid isPermaLink="false">https://radar.am/hy/news/social-2795323608/</guid>
+      <pubDate>Sat, 19 Dec 2026 08:34:58 -0000</pubDate>
+    </item>
+    <item>
+      <title>Տեղումներ չեն սպասվում, օդի ջերմաստիճանը կնվազիԱյսօր, 9:00Երևանում դեկտեմբերի 19-23-ն սպասվում է առանց տեղումների եղանակ։</title>
+      <link>https://radar.am/hy/news/social-2795210799/</link>
+      <description>Տեղումներ չեն սպասվում, օդի ջերմաստիճանը կնվազիԱյսօր, 9:00Երևանում դեկտեմբերի 19-23-ն սպասվում է առանց տեղումների եղանակ։ - Read on radar.am.</description>
+      <guid isPermaLink="false">https://radar.am/hy/news/social-2795210799/</guid>
+      <enclosure url="https://media.radar.am/media/articles/images/12152600076fa2ff3244e0aa425f08a9425d51.webp" length="1000000" type="image/jpeg" />
+      <pubDate>Sat, 19 Dec 2026 08:32:58 -0000</pubDate>
     </item>
     <item>
       <title>Պապոյանը ծանոթացել է «Constal»-ի արտադրությանն ու ներդրումային ծրագրերինԵրեկ, 23:56Արտադրական հզորություններն ընդլայնելու և արդիականացնելու համար ընկերությունն օգտվել է պետական աջակցությունից։</title>
@@ -59,84 +129,14 @@
       <description>Պապոյանը ծանոթացել է «Constal»-ի արտադրությանն ու ներդրումային ծրագրերինԵրեկ, 23:56Արտադրական հզորություններն ընդլայնելու և արդիականացնելու համար ընկերությունն օգտվել է պետական աջակցությունից։ - Read on radar.am.</description>
       <guid isPermaLink="false">https://radar.am/hy/news/social-2795211187/</guid>
       <enclosure url="https://media.radar.am/media/articles/images/121826cac0432e814040a2867f4331708fe5ad.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Sat, 19 Dec 2026 02:23:52 -0000</pubDate>
-    </item>
-    <item>
-      <title>Վերջին երկու միլիոն տարվա ռեկորդըԵրեկ, 23:20Met Office-ի կանխատեսմամբ՝ 2027 թվականին սպասվում է մթնոլորտում ածխաթթու գազի կոնցենտրացիայի աննախադեպ աճ։</title>
-      <link>https://radar.am/hy/news/science-2795218368/</link>
-      <description>Վերջին երկու միլիոն տարվա ռեկորդըԵրեկ, 23:20Met Office-ի կանխատեսմամբ՝ 2027 թվականին սպասվում է մթնոլորտում ածխաթթու գազի կոնցենտրացիայի աննախադեպ աճ։ - Read on radar.am.</description>
-      <guid isPermaLink="false">https://radar.am/hy/news/science-2795218368/</guid>
-      <enclosure url="https://media.radar.am/media/articles/images/121826e268c09ec42f4eb8aa6a0bf8cdf50758.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Sat, 19 Dec 2026 02:21:52 -0000</pubDate>
-    </item>
-    <item>
-      <title>Երեկ, 22:49Հայաստանը կհյուրընկալի «Մանկական Եվրատեսիլ 2027»-ը«Մանկական Եվրատեսիլ 2027» երգի մրցույթի անցկացման ամսաթիվը կհայտարարվի առաջիկայում։</title>
-      <link>https://radar.am/hy/news/culture-2795228385/</link>
-      <description>Երեկ, 22:49Հայաստանը կհյուրընկալի «Մանկական Եվրատեսիլ 2027»-ը«Մանկական Եվրատեսիլ 2027» երգի մրցույթի անցկացման ամսաթիվը կհայտարարվի առաջիկայում։ - Read on radar.am.</description>
-      <guid isPermaLink="false">https://radar.am/hy/news/culture-2795228385/</guid>
-      <enclosure url="https://media.radar.am/media/articles/images/1218260d71874be99f44c58fd8ef10298aca58.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Sat, 19 Dec 2026 02:19:52 -0000</pubDate>
-    </item>
-    <item>
-      <title>Երեկ, 22:27Չինաստանում արհեստական բանականությամբ «խելացի» հրացան են մշակումՏեխնոլոգիան նաև հնարավորություն է տալիս տարբերակել հակառակորդներին և դաշնակիցներին։</title>
-      <link>https://radar.am/hy/news/tech-2795127825/</link>
-      <description>Երեկ, 22:27Չինաստանում արհեստական բանականությամբ «խելացի» հրացան են մշակումՏեխնոլոգիան նաև հնարավորություն է տալիս տարբերակել հակառակորդներին և դաշնակիցներին։ - Read on radar.am.</description>
-      <guid isPermaLink="false">https://radar.am/hy/news/tech-2795127825/</guid>
-      <enclosure url="https://media.radar.am/media/articles/images/121826a80b0e60052846fc871f8fab58dc6d16.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Sat, 19 Dec 2026 02:17:52 -0000</pubDate>
-    </item>
-    <item>
-      <title>Երեկ, 21:58Ալիևն ու Օվերչուկը քննարկել են համագործակցության հեռանկարներըՆշելով երկկողմ օրակարգի հագեցած լինելը՝ Ալիևը հույս է հայտնել, որ Ալեքսեյ Օվերչուկի այցը հաջող կանցնի։</title>
-      <link>https://radar.am/hy/news/world-2795228434/</link>
-      <description>Երեկ, 21:58Ալիևն ու Օվերչուկը քննարկել են համագործակցության հեռանկարներըՆշելով երկկողմ օրակարգի հագեցած լինելը՝ Ալիևը հույս է հայտնել, որ Ալեքսեյ Օվերչուկի այցը հաջող կանցնի։ - Read on radar.am.</description>
-      <guid isPermaLink="false">https://radar.am/hy/news/world-2795228434/</guid>
-      <enclosure url="https://media.radar.am/media/articles/images/1218263cc354daef424f8885c64b46254cb3b1.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Sat, 19 Dec 2026 02:15:52 -0000</pubDate>
-    </item>
-    <item>
-      <title>Երեկ, 21:30Յուրաքանչյուր 100 բնակչից 47-ը տղամարդ է, 53-ը՝ կինԲնակչության 64 տոկոսը քաղաքաբնակ է, 36 տոկոսը՝ գյուղաբնակ։ Սեռային բաշխմամբ՝ բնակչության 47 տոկոսը տղամարդ է, 53 տոկոսը՝ կին։</title>
-      <link>https://radar.am/hy/news/numbers-2794818456/</link>
-      <description>Երեկ, 21:30Յուրաքանչյուր 100 բնակչից 47-ը տղամարդ է, 53-ը՝ կինԲնակչության 64 տոկոսը քաղաքաբնակ է, 36 տոկոսը՝ գյուղաբնակ։ Սեռային բաշխմամբ՝ բնակչության 47 տոկոսը տղամարդ է, 53 տոկոսը՝ կին։ - Read on radar.am.</description>
-      <guid isPermaLink="false">https://radar.am/hy/news/numbers-2794818456/</guid>
-      <enclosure url="https://media.radar.am/media/articles/images/121626777bad08a6354f9bbc813268113c411e.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Sat, 19 Dec 2026 02:13:52 -0000</pubDate>
-    </item>
-    <item>
-      <title>Երեկ, 21:14Միրզոյանն ու Գրոնոն քննարկել են Հայաստան-Ադրբեջան խաղաղության գործընթացըՄտքեր են փոխանակվել նաև Դորալում «Մեծ քսանյակի» գագաթնաժողովի շրջանակներում «Թրամփի ուղի՝ հանուն միջազգային խաղաղության և բարգավաճման համաձայնության» հռչակագրի ստորագրման միջոցով ստեղծվող նոր հնարավորությունների շուրջ:</title>
-      <link>https://radar.am/hy/news/politics-2795220714/</link>
-      <description>Երեկ, 21:14Միրզոյանն ու Գրոնոն քննարկել են Հայաստան-Ադրբեջան խաղաղության գործընթացըՄտքեր են փոխանակվել նաև Դորալում «Մեծ քսանյակի» գագաթնաժողովի շրջանակներում «Թրամփի ուղի՝ հանուն միջազգային խաղաղության և բարգավաճման համաձայնության» հռչակագրի ստորագրման միջոցով ստեղծվող նոր հնարավորությունների շուրջ: - Read on radar.am.</description>
-      <guid isPermaLink="false">https://radar.am/hy/news/politics-2795220714/</guid>
-      <pubDate>Sat, 19 Dec 2026 02:11:52 -0000</pubDate>
-    </item>
-    <item>
-      <title>Երեկ, 20:55Վերանայվելու է ՃՏՊ-ների ԱՊՊԱ համակարգով ձևակերպման կարգըՆոր համակարգի ներդրումը նախատեսվում է 2027թ. հունիսի 1-ից։</title>
-      <link>https://radar.am/hy/news/yerevan-2795220663/</link>
-      <description>Երեկ, 20:55Վերանայվելու է ՃՏՊ-ների ԱՊՊԱ համակարգով ձևակերպման կարգըՆոր համակարգի ներդրումը նախատեսվում է 2027թ. հունիսի 1-ից։ - Read on radar.am.</description>
-      <guid isPermaLink="false">https://radar.am/hy/news/yerevan-2795220663/</guid>
-      <pubDate>Sat, 19 Dec 2026 02:09:52 -0000</pubDate>
-    </item>
-    <item>
-      <title>Երևանում վթարների ձևակերպման նոր կարգը կգործարկվի 2027թ․ հունիսի 1-իցԵրեկ, 20:41Ներքին գործերի նախարարության, Կենտրոնական բանկի, Հայաստանի ավտոապահովագրողների բյուրոյի ներկայացուցիչների հետ գործընկերների հետ քննարկել ենք պատահարների հետևանքով երթևեկության խաթարումը նվազեցնելու մեխանիզմները։</title>
-      <link>https://radar.am/hy/news/yerevan-2795220046/</link>
-      <description>Երևանում վթարների ձևակերպման նոր կարգը կգործարկվի 2027թ․ հունիսի 1-իցԵրեկ, 20:41Ներքին գործերի նախարարության, Կենտրոնական բանկի, Հայաստանի ավտոապահովագրողների բյուրոյի ներկայացուցիչների հետ գործընկերների հետ քննարկել ենք պատահարների հետևանքով երթևեկության խաթարումը նվազեցնելու մեխանիզմները։ - Read on radar.am.</description>
-      <guid isPermaLink="false">https://radar.am/hy/news/yerevan-2795220046/</guid>
-      <enclosure url="https://media.radar.am/media/articles/images/121826dfe3deef4c2a49e495022083f2ffe30e.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Sat, 19 Dec 2026 02:07:52 -0000</pubDate>
-    </item>
-    <item>
-      <title>Առաջին անգամ հայտնաբերվել է «մահացած» և «չկայացած» աստղերից կազմված զույգԵրեկ, 20:26Հնարավորություն է տալիս ուսումնասիրել նման աստղային զույգի ձևավորումը։</title>
-      <link>https://radar.am/hy/news/science-2795134339/</link>
-      <description>Առաջին անգամ հայտնաբերվել է «մահացած» և «չկայացած» աստղերից կազմված զույգԵրեկ, 20:26Հնարավորություն է տալիս ուսումնասիրել նման աստղային զույգի ձևավորումը։ - Read on radar.am.</description>
-      <guid isPermaLink="false">https://radar.am/hy/news/science-2795134339/</guid>
-      <enclosure url="https://media.radar.am/media/articles/images/121826ae302fef58ee41db870952bbdd600b1e.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Sat, 19 Dec 2026 02:05:52 -0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 08:30:58 -0000</pubDate>
     </item>
     <item>
       <title>Ռադար-Զրույց</title>
       <link>https://radar.am/hy/category/radar-interview/</link>
       <description>Ռադար-Զրույց - Read on radar.am.</description>
       <guid isPermaLink="false">https://radar.am/hy/category/radar-interview/</guid>
-      <pubDate>Sat, 19 Dec 2026 02:03:52 -0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 08:28:58 -0000</pubDate>
     </item>
     <item>
       <title>17 Դեկտեմբերի, 20:32ՀՀ-ում ФСБ-ի աշխատակիցները կարող են մի ամբողջ շարժում ղեկավարել (ՏԵՍԱՆՅՈՒԹ)</title>
@@ -144,7 +144,7 @@
       <description>17 Դեկտեմբերի, 20:32ՀՀ-ում ФСБ-ի աշխատակիցները կարող են մի ամբողջ շարժում ղեկավարել (ՏԵՍԱՆՅՈՒԹ) - Read on radar.am.</description>
       <guid isPermaLink="false">https://radar.am/hy/news/radar-interview-2795019874/</guid>
       <enclosure url="https://media.radar.am/media/articles/images/12172681fee2d744d346c18871779deae50f72.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Sat, 19 Dec 2026 02:01:52 -0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 08:26:58 -0000</pubDate>
     </item>
     <item>
       <title>15 Դեկտեմբերի, 19:31ԱՄՆ-ն մտել է մեր ռեգիոն. Պուտինը սա վտանգ է համարում (ՏԵՍԱՆՅՈՒԹ)</title>
@@ -152,7 +152,7 @@
       <description>15 Դեկտեմբերի, 19:31ԱՄՆ-ն մտել է մեր ռեգիոն. Պուտինը սա վտանգ է համարում (ՏԵՍԱՆՅՈՒԹ) - Read on radar.am.</description>
       <guid isPermaLink="false">https://radar.am/hy/news/radar-interview-2794631682/</guid>
       <enclosure url="https://media.radar.am/media/articles/images/12152675bc76e220ae4ea0a4add6004f277989.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Sat, 19 Dec 2026 01:59:52 -0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 08:24:58 -0000</pubDate>
     </item>
     <item>
       <title>11 Դեկտեմբերի, 20:326 ձայնը Պուտինի գրպանում է, բայց դա գին ունի (ՏԵՍԱՆՅՈՒԹ)</title>
@@ -160,7 +160,7 @@
       <description>11 Դեկտեմբերի, 20:326 ձայնը Պուտինի գրպանում է, բայց դա գին ունի (ՏԵՍԱՆՅՈՒԹ) - Read on radar.am.</description>
       <guid isPermaLink="false">https://radar.am/hy/news/radar-interview-2793914704/</guid>
       <enclosure url="https://media.radar.am/media/articles/images/121126044ae3ca288f4efc8b17df938cd2d4f1.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Sat, 19 Dec 2026 01:57:52 -0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 08:22:58 -0000</pubDate>
     </item>
   </channel>
 </rss>
