@@ -5,7 +5,7 @@
     <link>https://civic.am/last-news</link>
     <description>Cleaned RSS feed updated from Civic.am.</description>
     <language>hy</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:21:50 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:33:16 -0000</lastBuildDate>
     <image>
       <url>https://civic.am/assets/img/logo.svg</url>
       <title>Civic.am</title>
@@ -17,7 +17,7 @@
       <description>Վերջին լուրեր - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/last-news</guid>
       <enclosure url="https://civic.am/media/2024/06/04/54e0b527ad56ef4fc6dbee0929416a08173e97a2.svg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 20:21:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 08:33:16 -0000</pubDate>
     </item>
     <item>
       <title>Քաղաքականություն</title>
@@ -25,7 +25,7 @@
       <description>Քաղաքականություն - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/politics</guid>
       <enclosure url="https://civic.am/media/2024/06/04/ee9d67f3bae2933126d54f7ed12f02ac869e2746.svg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 20:19:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 08:31:16 -0000</pubDate>
     </item>
     <item>
       <title>Տնտեսություն</title>
@@ -33,7 +33,7 @@
       <description>Տնտեսություն - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/economy</guid>
       <enclosure url="https://civic.am/media/2024/06/04/6250050b286fb0f4d5ca02a2960ff947fae23145.svg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 20:17:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 08:29:16 -0000</pubDate>
     </item>
     <item>
       <title>Հասարակություն</title>
@@ -41,7 +41,7 @@
       <description>Հասարակություն - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/society</guid>
       <enclosure url="https://civic.am/media/2024/06/04/a8c5d5498c6320597fb01c9cdf47748c74e9f67c.svg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 20:15:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 08:27:16 -0000</pubDate>
     </item>
     <item>
       <title>Պաշտոնական</title>
@@ -49,7 +49,7 @@
       <description>Պաշտոնական - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/official</guid>
       <enclosure url="https://civic.am/media/2024/06/04/aba87cc2532bd0ceeaa3ca740a996a96c8d862c2.svg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 20:13:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 08:25:16 -0000</pubDate>
     </item>
     <item>
       <title>Հաղորդաշարեր</title>
@@ -57,7 +57,15 @@
       <description>Հաղորդաշարեր - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/broadcasts</guid>
       <enclosure url="https://civic.am/media/2024/06/04/2fe324aae22ec12dd2a977f3395175029028444a.svg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 20:11:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 08:23:16 -0000</pubDate>
+    </item>
+    <item>
+      <title>ՔաղաքականությունՄենք մուտք ենք գործում TRIPP-ի իրագործման գործնական հաջորդ փուլ. Նիկոլ Փաշինյան</title>
+      <link>https://civic.am/news/128197</link>
+      <description>ՔաղաքականությունՄենք մուտք ենք գործում TRIPP-ի իրագործման գործնական հաջորդ փուլ. Նիկոլ Փաշինյան - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/news/128197</guid>
+      <enclosure url="https://civic.am/thumbs/108x108/2026/12/30/4a59a682f989e0b6701e4f0a8eec3acf54ff4b60.jpg" length="1000000" type="image/jpeg" />
+      <pubDate>Wed, 30 Dec 2026 08:21:16 -0000</pubDate>
     </item>
     <item>
       <title>Հասարակություն8 հոգի ազատվել է դեպքից հետո, փաստեր կան, կբացահայտվի․ Հակոբյանը՝ իր դեմ մահափորձի մասին</title>
@@ -65,7 +73,7 @@
       <description>Հասարակություն8 հոգի ազատվել է դեպքից հետո, փաստեր կան, կբացահայտվի․ Հակոբյանը՝ իր դեմ մահափորձի մասին - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/news/128169</guid>
       <enclosure url="https://civic.am/thumbs/108x108/2026/12/29/1594efb008b78f3bc46980540fb707ff52d0c695.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 20:09:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 08:19:16 -0000</pubDate>
     </item>
     <item>
       <title>ՀասարակությունԲարեգործական ընթրիքը այս տարի աննախադեպ հաջողված էր․ Աննա Հակոբյան</title>
@@ -73,7 +81,7 @@
       <description>ՀասարակությունԲարեգործական ընթրիքը այս տարի աննախադեպ հաջողված էր․ Աննա Հակոբյան - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/news/128158</guid>
       <enclosure url="https://civic.am/thumbs/108x108/2026/12/29/6cb99a318d80a651af3369b808c673fc073d7989.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 20:07:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 08:17:16 -0000</pubDate>
     </item>
     <item>
       <title>ՏնտեսությունՄի քանի երկրների հետ գազ ներմուծելու մասին հարց ենք քննարկել, առաջիկայում խնդիրը կլուծենք․ Խուդաթյան</title>
@@ -81,95 +89,87 @@
       <description>ՏնտեսությունՄի քանի երկրների հետ գազ ներմուծելու մասին հարց ենք քննարկել, առաջիկայում խնդիրը կլուծենք․ Խուդաթյան - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/news/128142</guid>
       <enclosure url="https://civic.am/thumbs/108x108/2026/12/28/3001b2b052290c718007b1d255eefa49aebb7894.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 20:05:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 08:15:16 -0000</pubDate>
     </item>
     <item>
-      <title>ԱշխարհԹուրքիայի հետ քննարկում ենք երկրորդ կամրջի կառուցման հարցը, Մարգարայի անցակետը պատրաստ է</title>
-      <link>https://civic.am/news/128141</link>
-      <description>ԱշխարհԹուրքիայի հետ քննարկում ենք երկրորդ կամրջի կառուցման հարցը, Մարգարայի անցակետը պատրաստ է - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/128141</guid>
-      <enclosure url="https://civic.am/thumbs/108x108/2026/12/28/8e79e1c43b886099f3c078dad1c39c090b228c86.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 20:03:50 -0000</pubDate>
+      <title>ՀասարակությունARCA քարտերով անկանխիկ գնումների հետվճարի ծրագիրը կշարունակվի նաև 2027 թվականին</title>
+      <link>https://civic.am/news/128199</link>
+      <description>ՀասարակությունARCA քարտերով անկանխիկ գնումների հետվճարի ծրագիրը կշարունակվի նաև 2027 թվականին - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/news/128199</guid>
+      <enclosure url="https://civic.am/thumbs/696x444/2026/12/30/4ec42f2d620115b280eab90d7dc5621dfddb7be6.jpg" length="1000000" type="image/jpeg" />
+      <pubDate>Wed, 30 Dec 2026 08:13:16 -0000</pubDate>
+    </item>
+    <item>
+      <title>ՀասարակությունԼորուտ բնակավայրում տուն է հրդեհվել</title>
+      <link>https://civic.am/news/128195</link>
+      <description>ՀասարակությունԼորուտ բնակավայրում տուն է հրդեհվել - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/news/128195</guid>
+      <enclosure url="https://civic.am/thumbs/108x108/2026/12/30/4a0accb62b292c6203cb9794787fa280c65058d8.jpg" length="1000000" type="image/jpeg" />
+      <pubDate>Wed, 30 Dec 2026 08:11:16 -0000</pubDate>
+    </item>
+    <item>
+      <title>ՀասարակությունԱյս մրցանակը Վահե Մելքոնյանի երկարամյա բարեխիղճ ծառայության, նվիրումի և պատասխանատվության արժևորումն է. ՆԳՆ</title>
+      <link>https://civic.am/news/128194</link>
+      <description>ՀասարակությունԱյս մրցանակը Վահե Մելքոնյանի երկարամյա բարեխիղճ ծառայության, նվիրումի և պատասխանատվության արժևորումն է. ՆԳՆ - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/news/128194</guid>
+      <enclosure url="https://civic.am/thumbs/108x108/2026/12/30/485f4ad37963a9c490051b8e92238df5007c68aa.jpg" length="1000000" type="image/jpeg" />
+      <pubDate>Wed, 30 Dec 2026 08:09:16 -0000</pubDate>
+    </item>
+    <item>
+      <title>ՀասարակությունՊՆ-ն և Հակակոռուպցիոն կոմիտեն համատեղ օպերացիա են իրականացրել. կաշառք ստանալու պահին ձերբակալվել է Էրեբունու զինկոմը</title>
+      <link>https://civic.am/news/128193</link>
+      <description>ՀասարակությունՊՆ-ն և Հակակոռուպցիոն կոմիտեն համատեղ օպերացիա են իրականացրել. կաշառք ստանալու պահին ձերբակալվել է Էրեբունու զինկոմը - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/news/128193</guid>
+      <enclosure url="https://civic.am/thumbs/108x108/2026/12/30/e7aa7e40672d7b12e2081b07201b3c7332e9ebf7.jpg" length="1000000" type="image/jpeg" />
+      <pubDate>Wed, 30 Dec 2026 08:07:16 -0000</pubDate>
+    </item>
+    <item>
+      <title>Ինչ նվիրել ամուսնուն Ամանորին</title>
+      <link>https://civic.am/news/128198</link>
+      <description>Ինչ նվիրել ամուսնուն Ամանորին - Read on Civic.am.</description>
+      <guid isPermaLink="false">https://civic.am/news/128198</guid>
+      <enclosure url="https://civic.am/thumbs/540x362/2026/12/30/f97cc241fae36d5c642c58e864c78ed12c733b9a.webp" length="1000000" type="image/jpeg" />
+      <pubDate>Wed, 30 Dec 2026 08:05:16 -0000</pubDate>
     </item>
     <item>
       <title>ՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ</title>
       <link>https://civic.am/news/128192</link>
       <description>ՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/news/128192</guid>
-      <enclosure url="https://civic.am/thumbs/696x444/2026/12/29/ab46e572d9db0eff78fe4e8bb8eba9691dfdfd00.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 20:01:50 -0000</pubDate>
+      <enclosure url="https://civic.am/thumbs/540x362/2026/12/29/ab46e572d9db0eff78fe4e8bb8eba9691dfdfd00.jpg" length="1000000" type="image/jpeg" />
+      <pubDate>Wed, 30 Dec 2026 08:03:16 -0000</pubDate>
     </item>
     <item>
       <title>Ռուբեն Ռուբինյանը «Մեր ժամանակների հերոսը 2026» մրցանակը հանձնել է ջրասուզակ Վահե Մելքոնյանին</title>
       <link>https://civic.am/news/128191</link>
       <description>Ռուբեն Ռուբինյանը «Մեր ժամանակների հերոսը 2026» մրցանակը հանձնել է ջրասուզակ Վահե Մելքոնյանին - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/news/128191</guid>
-      <enclosure url="https://civic.am/thumbs/108x108/2026/12/29/8b11f1ebd9aa0385f952ff87dab48ad2e2d4043a.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 19:59:50 -0000</pubDate>
+      <enclosure url="https://civic.am/thumbs/540x362/2026/12/29/8b11f1ebd9aa0385f952ff87dab48ad2e2d4043a.jpg" length="1000000" type="image/jpeg" />
+      <pubDate>Wed, 30 Dec 2026 08:01:16 -0000</pubDate>
     </item>
     <item>
       <title>«Մեր ժամանակների հերոսը 2026» գլխավոր մրցանակը շնորհվել է ռեժիսոր և անիմատոր Արթուր Միքայելյանին</title>
       <link>https://civic.am/news/128190</link>
       <description>«Մեր ժամանակների հերոսը 2026» գլխավոր մրցանակը շնորհվել է ռեժիսոր և անիմատոր Արթուր Միքայելյանին - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/news/128190</guid>
-      <enclosure url="https://civic.am/thumbs/108x108/2026/12/29/f98fb576eaac86fbffc8fae77bba81ead5d0e1c0.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 19:57:50 -0000</pubDate>
+      <enclosure url="https://civic.am/thumbs/540x362/2026/12/29/f98fb576eaac86fbffc8fae77bba81ead5d0e1c0.jpg" length="1000000" type="image/jpeg" />
+      <pubDate>Wed, 30 Dec 2026 07:59:16 -0000</pubDate>
     </item>
     <item>
       <title>Աշտարակում տղամարդու աշխատավայրին կից պահակատնից հայտնաբերվել է ավելի քան 100 գրամ մարիխուանա</title>
       <link>https://civic.am/news/128189</link>
       <description>Աշտարակում տղամարդու աշխատավայրին կից պահակատնից հայտնաբերվել է ավելի քան 100 գրամ մարիխուանա - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/news/128189</guid>
-      <enclosure url="https://civic.am/thumbs/108x108/2026/12/29/bc2ccbe26c60a784aedf49837d52222dc8a51d51.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 19:55:50 -0000</pubDate>
+      <enclosure url="https://civic.am/thumbs/540x362/2026/12/29/bc2ccbe26c60a784aedf49837d52222dc8a51d51.jpg" length="1000000" type="image/jpeg" />
+      <pubDate>Wed, 30 Dec 2026 07:57:16 -0000</pubDate>
     </item>
     <item>
       <title>Մարգարայի սահմանային անցակետը տեղափոխելու մասին որոշում չկա․ ՊԵԿ-ի պարզաբանումը</title>
       <link>https://civic.am/news/128188</link>
       <description>Մարգարայի սահմանային անցակետը տեղափոխելու մասին որոշում չկա․ ՊԵԿ-ի պարզաբանումը - Read on Civic.am.</description>
       <guid isPermaLink="false">https://civic.am/news/128188</guid>
-      <enclosure url="https://civic.am/thumbs/108x108/2026/12/29/57692b47db6b15acc21d2f29eb6f24af724237ca.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 19:53:50 -0000</pubDate>
-    </item>
-    <item>
-      <title>ՀՀ վարչապետը հանձնում է «Մեր ժամանակների հերոսը» մրցանակաբաշխության գլխավոր մրցանակը. ՈՒՂԻՂ</title>
-      <link>https://civic.am/news/128187</link>
-      <description>ՀՀ վարչապետը հանձնում է «Մեր ժամանակների հերոսը» մրցանակաբաշխության գլխավոր մրցանակը. ՈՒՂԻՂ - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/128187</guid>
-      <enclosure url="https://civic.am/thumbs/540x362/2026/12/29/1918248bd78dbee15fa386b870e4c6b2fd4b5d92.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 19:51:50 -0000</pubDate>
-    </item>
-    <item>
-      <title>ՍԱՏՄ պաշտոնյաների մասնակցությամբ միջադեպի առթիվ քրեական վարույթ է նախաձեռնվել</title>
-      <link>https://civic.am/news/128186</link>
-      <description>ՍԱՏՄ պաշտոնյաների մասնակցությամբ միջադեպի առթիվ քրեական վարույթ է նախաձեռնվել - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/128186</guid>
-      <enclosure url="https://civic.am/thumbs/540x362/2026/12/29/6bf374ee128277149b3a5fb2c5165751047c096a.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 19:49:50 -0000</pubDate>
-    </item>
-    <item>
-      <title>Հուշարձանը վնասած 75-ամյա տղամարդը ձերբակալվել է</title>
-      <link>https://civic.am/news/128185</link>
-      <description>Հուշարձանը վնասած 75-ամյա տղամարդը ձերբակալվել է - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/128185</guid>
-      <enclosure url="https://civic.am/thumbs/540x362/2026/12/29/9f20cf772e48a3af745a63643b3a3e180719a16d.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 19:47:50 -0000</pubDate>
-    </item>
-    <item>
-      <title>«Արթիկ» ՔԿՀ-ում հորած պանրի միջից հայտնաբերվել է թմրամիջոցի նմանվող զանգվածներով 39 փաթեթ</title>
-      <link>https://civic.am/news/128184</link>
-      <description>«Արթիկ» ՔԿՀ-ում հորած պանրի միջից հայտնաբերվել է թմրամիջոցի նմանվող զանգվածներով 39 փաթեթ - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/128184</guid>
-      <enclosure url="https://civic.am/thumbs/540x362/2026/12/29/b383f3f3270c34221e96cde26d0aa57e029c8785.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 19:45:50 -0000</pubDate>
-    </item>
-    <item>
-      <title>2026թ․-ին մթերվել է շուրջ 265․4 հազար տոննա պտուղ-բանջարեղեն․ Գևորգ Պապոյան</title>
-      <link>https://civic.am/news/128183</link>
-      <description>2026թ․-ին մթերվել է շուրջ 265․4 հազար տոննա պտուղ-բանջարեղեն․ Գևորգ Պապոյան - Read on Civic.am.</description>
-      <guid isPermaLink="false">https://civic.am/news/128183</guid>
-      <enclosure url="https://civic.am/thumbs/540x362/2026/12/29/d36cd3bdabe9b09cda20c4810c12aacb3916261b.jpg" length="1000000" type="image/jpeg" />
-      <pubDate>Tue, 29 Dec 2026 19:43:50 -0000</pubDate>
+      <enclosure url="https://civic.am/thumbs/540x362/2026/12/29/57692b47db6b15acc21d2f29eb6f24af724237ca.jpg" length="1000000" type="image/jpeg" />
+      <pubDate>Wed, 30 Dec 2026 07:55:16 -0000</pubDate>
     </item>
   </channel>
 </rss>
