@@ -5,40 +5,56 @@
     <link>https://armenpress.am/hy/articles</link>
     <description>Cleaned RSS feed updated from armenpress.am.</description>
     <language>hy</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:35:37 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:03:33 -0000</lastBuildDate>
     <image>
       <url>https://armenpress.am/assets/companies/armenpress-indigo-hy.svg</url>
       <title>armenpress.am</title>
       <link>https://armenpress.am/hy/articles</link>
     </image>
     <item>
+      <title>Երևան-1 °C</title>
+      <link>https://armenpress.am/hy/articles/weather</link>
+      <description>Երևան-1 °C - Read on armenpress.am.</description>
+      <guid isPermaLink="false">https://armenpress.am/hy/articles/weather</guid>
+      <enclosure url="https://armenpress.am/assets/weather/13n.svg" length="1000000" type="image/jpeg" />
+      <pubDate>Fri, 01 Jan 2027 18:03:33 -0000</pubDate>
+    </item>
+    <item>
       <title>USD / AMD356.99</title>
       <link>https://armenpress.am/hy/articles/economy</link>
       <description>USD / AMD356.99 - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/articles/economy</guid>
       <enclosure url="https://armenpress.am/assets/icons/statisticsArrowIcon.svg" length="1000000" type="image/jpeg" />
-      <pubDate>Fri, 01 Jan 2027 09:35:37 -0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 18:01:33 -0000</pubDate>
     </item>
     <item>
       <title>Փաստերի ստուգում</title>
       <link>https://armenpress.am/hy/articles/fact-check</link>
       <description>Փաստերի ստուգում - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/articles/fact-check</guid>
-      <pubDate>Fri, 01 Jan 2027 09:33:37 -0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:59:33 -0000</pubDate>
     </item>
     <item>
       <title>Հատուկ նախագծեր</title>
       <link>https://armenpress.am/hy/articles/projects</link>
       <description>Հատուկ նախագծեր - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/articles/projects</guid>
-      <pubDate>Fri, 01 Jan 2027 09:31:37 -0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:57:33 -0000</pubDate>
     </item>
     <item>
       <title>Հարցազրույց</title>
       <link>https://armenpress.am/hy/articles/interviews</link>
       <description>Հարցազրույց - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/articles/interviews</guid>
-      <pubDate>Fri, 01 Jan 2027 09:29:37 -0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:55:33 -0000</pubDate>
+    </item>
+    <item>
+      <title>17:04ՀայաստանՕդի ջերմաստիճանը կնվազի ևս 2-4 աստիճանով</title>
+      <link>https://armenpress.am/hy/article/1269687</link>
+      <description>17:04ՀայաստանՕդի ջերմաստիճանը կնվազի ևս 2-4 աստիճանով - Read on armenpress.am.</description>
+      <guid isPermaLink="false">https://armenpress.am/hy/article/1269687</guid>
+      <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2027/01/01/SBa4Z3hx8hgbh3OYwYRu1L62Ph9dGXAomXpNFZ7K.webp" length="1000000" type="image/jpeg" />
+      <pubDate>Fri, 01 Jan 2027 17:53:33 -0000</pubDate>
     </item>
     <item>
       <title>12:38Նոր տարին՝ նոր տանը․ երեք ընտանիք և երեք պատմություն՝ սեփական տունն ունենալու երազանքի իրականացման ու նոր սկզբի մասի</title>
@@ -46,7 +62,7 @@
       <description>12:38Նոր տարին՝ նոր տանը․ երեք ընտանիք և երեք պատմություն՝ սեփական տունն ունենալու երազանքի իրականացման ու նոր սկզբի մասի - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/article/1269686</guid>
       <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2027/01/01/ozDH7E1UcWBakwDmsWBazXKld37ffiTNcfoTdraX.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Fri, 01 Jan 2027 09:27:37 -0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:51:33 -0000</pubDate>
     </item>
     <item>
       <title>11:54ՀայաստանՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ</title>
@@ -54,7 +70,7 @@
       <description>11:54ՀայաստանՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/article/1269685</guid>
       <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2027/01/01/QA01SPmjVKe832JSdbzFm8olFhrtAD2NMNiJNPxL.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Fri, 01 Jan 2027 09:25:37 -0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:49:33 -0000</pubDate>
     </item>
     <item>
       <title>00:00ՀայաստանՅուրաքանչյուր քաղաքացի պատմություն կերտողի կարգավիճակում է հայտնվել. վարչապետի ամանորյա ուղերձը</title>
@@ -62,7 +78,7 @@
       <description>00:00ՀայաստանՅուրաքանչյուր քաղաքացի պատմություն կերտողի կարգավիճակում է հայտնվել. վարչապետի ամանորյա ուղերձը - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/article/1269683</guid>
       <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2026/12/31/K97AOIX4OIlkwmJsaIE3feB7b3vxvYCumbsUGdwX.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Fri, 01 Jan 2027 09:23:37 -0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:47:33 -0000</pubDate>
     </item>
     <item>
       <title>22:12, 31 դեկտեմբերի 2026ՀայաստանԵկել է ապրելու, ոչ թե գոյատևելու ժամանակը. ԱԺ նախագահի շնորհավորական ուղերձը</title>
@@ -70,7 +86,7 @@
       <description>22:12, 31 դեկտեմբերի 2026ՀայաստանԵկել է ապրելու, ոչ թե գոյատևելու ժամանակը. ԱԺ նախագահի շնորհավորական ուղերձը - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/article/1269684</guid>
       <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2026/12/31/dPGkMyBgG59oNnMfpOk20kJomR2Dc1rryRxaDX9o.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Fri, 01 Jan 2027 09:21:37 -0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:45:33 -0000</pubDate>
     </item>
     <item>
       <title>18:17, 31 դեկտեմբերի 2026ՀայաստանՖրանսիան պատրաստ է նպաստել ԹՐԻՓՓ-ի իրականացմանը և այդ նպատակով քննարկումներ է վարում գործընկերների հետ</title>
@@ -78,7 +94,7 @@
       <description>18:17, 31 դեկտեմբերի 2026ՀայաստանՖրանսիան պատրաստ է նպաստել ԹՐԻՓՓ-ի իրականացմանը և այդ նպատակով քննարկումներ է վարում գործընկերների հետ - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/article/1269682</guid>
       <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2026/12/31/FoppubscoQZkprO6gtTpU2SruCixiW9dLNEd9k52.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Fri, 01 Jan 2027 09:19:37 -0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:43:33 -0000</pubDate>
     </item>
     <item>
       <title>14:16, 31 դեկտեմբերի 2026ՀայաստանԿԲ-ն իրավական փոփոխություններ է կատարել ռեպո գործառնությունների համար ընդունելի արժեթղթերի վերաբերյալ</title>
@@ -86,7 +102,7 @@
       <description>14:16, 31 դեկտեմբերի 2026ՀայաստանԿԲ-ն իրավական փոփոխություններ է կատարել ռեպո գործառնությունների համար ընդունելի արժեթղթերի վերաբերյալ - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/article/1269681</guid>
       <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2026/12/31/9eGFow0aXW9hB6qZ2rUh6frF0u3iIj3KjIpic1ew.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Fri, 01 Jan 2027 09:17:37 -0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:41:33 -0000</pubDate>
     </item>
     <item>
       <title>11:40, 31 դեկտեմբերի 2026ՄարզերՏեղի է ունեցել Մարտունի համայնքի 2027 թվականի բյուջեի նախագծի հանրային քննարկումը</title>
@@ -94,7 +110,7 @@
       <description>11:40, 31 դեկտեմբերի 2026ՄարզերՏեղի է ունեցել Մարտունի համայնքի 2027 թվականի բյուջեի նախագծի հանրային քննարկումը - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/article/1269680</guid>
       <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2026/12/31/PjFiHPbFgKU5ELrDBqI7YgYzgyCXIyW0OrdUnBQC.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Fri, 01 Jan 2027 09:15:37 -0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:39:33 -0000</pubDate>
     </item>
     <item>
       <title>11:36, 31 դեկտեմբերի 2026ՀայաստանՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ</title>
@@ -102,15 +118,15 @@
       <description>11:36, 31 դեկտեմբերի 2026ՀայաստանՀՀ տարածքում կան փակ և դժվարանցանելի ավտոճանապարհներ - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/article/1269679</guid>
       <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2026/12/31/cudWfzsvSNwdiTpmF5fNEmMuC8SOEqJHPWb78O8w.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Fri, 01 Jan 2027 09:13:37 -0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:37:33 -0000</pubDate>
     </item>
     <item>
       <title>11:34, 31 դեկտեմբերի 2026ՄարզերԳավառի պետական համալսարանում կազմակերպված տոնական ցերեկույթը վերածվել է համաշխարհային մշակութային արժեքների ցուցադրության</title>
       <link>https://armenpress.am/hy/article/1269678</link>
       <description>11:34, 31 դեկտեմբերի 2026ՄարզերԳավառի պետական համալսարանում կազմակերպված տոնական ցերեկույթը վերածվել է համաշխարհային մշակութային արժեքների ցուցադրության - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/article/1269678</guid>
-      <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2027/01/01/ozDH7E1UcWBakwDmsWBazXKld37ffiTNcfoTdraX.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Fri, 01 Jan 2027 09:11:37 -0000</pubDate>
+      <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2027/01/01/SBa4Z3hx8hgbh3OYwYRu1L62Ph9dGXAomXpNFZ7K.webp" length="1000000" type="image/jpeg" />
+      <pubDate>Fri, 01 Jan 2027 17:35:33 -0000</pubDate>
     </item>
     <item>
       <title>23:32, 30 դեկտեմբերի 2026ԻրավունքՌոբերտ Քոչարյանի առողջության պահպանման իրավունքի ապահովման հարցը ՄԻՊ-ի ուշադրության ներքո է</title>
@@ -118,7 +134,7 @@
       <description>23:32, 30 դեկտեմբերի 2026ԻրավունքՌոբերտ Քոչարյանի առողջության պահպանման իրավունքի ապահովման հարցը ՄԻՊ-ի ուշադրության ներքո է - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/article/1269677</guid>
       <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2026/12/30/Mm2uuI8KKsSISACf69LlYYAyV28ftNHE7XIZxKRn.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Fri, 01 Jan 2027 09:09:37 -0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:33:33 -0000</pubDate>
     </item>
     <item>
       <title>22:33, 30 դեկտեմբերի 2026Հայաստան2026-ի կարևոր իրադարձությունները «Արմենպրես»-ի տեսախցիկից</title>
@@ -126,7 +142,7 @@
       <description>22:33, 30 դեկտեմբերի 2026Հայաստան2026-ի կարևոր իրադարձությունները «Արմենպրես»-ի տեսախցիկից - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/article/1269676</guid>
       <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2026/12/30/cC3MEBjcgTdhiCwU6b3NaiVON7ljJEPPX7QR4Nv1.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Fri, 01 Jan 2027 09:07:37 -0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:31:33 -0000</pubDate>
     </item>
     <item>
       <title>22:11, 30 դեկտեմբերի 2026ԻրավունքՌոբերտ Քոչարյանը հիվանդանոցից դուրս է գրվել սահմանված բոլոր ընթացակարգերի պահպանմամբ. Առողջապահության նախարարություն</title>
@@ -134,7 +150,7 @@
       <description>22:11, 30 դեկտեմբերի 2026ԻրավունքՌոբերտ Քոչարյանը հիվանդանոցից դուրս է գրվել սահմանված բոլոր ընթացակարգերի պահպանմամբ. Առողջապահության նախարարություն - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/article/1269675</guid>
       <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2026/12/30/mQd0iDuK8vE6SXb9pQY6FYAcEynTncdQ42IYNKsQ.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Fri, 01 Jan 2027 09:05:37 -0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:29:33 -0000</pubDate>
     </item>
     <item>
       <title>20:24, 30 դեկտեմբերի 2026ԻրավունքՌոբերտ Քոչարյանը հիվանդանոցից տեղափոխվել է քրեակատարողական հիմնարկ</title>
@@ -142,7 +158,7 @@
       <description>20:24, 30 դեկտեմբերի 2026ԻրավունքՌոբերտ Քոչարյանը հիվանդանոցից տեղափոխվել է քրեակատարողական հիմնարկ - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/article/1269674</guid>
       <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2026/12/30/SMnX0jNzYo6aKaoqXVjVHC1gWpUHK4jFj4SVHRQP.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Fri, 01 Jan 2027 09:03:37 -0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:27:33 -0000</pubDate>
     </item>
     <item>
       <title>20:00, 30 դեկտեմբերի 2026ՀայաստանՇնորհավոր Ամանոր և Սուրբ Ծնունդ</title>
@@ -150,23 +166,7 @@
       <description>20:00, 30 դեկտեմբերի 2026ՀայաստանՇնորհավոր Ամանոր և Սուրբ Ծնունդ - Read on armenpress.am.</description>
       <guid isPermaLink="false">https://armenpress.am/hy/article/1269667</guid>
       <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2026/12/30/bdPY02RJ6KFiR4MwXXYw3X4GXBC8TRsDWxE07L2B.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Fri, 01 Jan 2027 09:01:37 -0000</pubDate>
-    </item>
-    <item>
-      <title>19:49, 30 դեկտեմբերի 2026ՀայաստանՍահմանին հանդիպումը ժպիտով ու ջերմ վերաբերմունքով․ ԱԱԾ սահմանապահների ծառայությունը</title>
-      <link>https://armenpress.am/hy/article/1269673</link>
-      <description>19:49, 30 դեկտեմբերի 2026ՀայաստանՍահմանին հանդիպումը ժպիտով ու ջերմ վերաբերմունքով․ ԱԱԾ սահմանապահների ծառայությունը - Read on armenpress.am.</description>
-      <guid isPermaLink="false">https://armenpress.am/hy/article/1269673</guid>
-      <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2026/12/30/STMso2ui2IC40FTK32Q5m5MotKSxnei4jl5Z1bnw.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Fri, 01 Jan 2027 08:59:37 -0000</pubDate>
-    </item>
-    <item>
-      <title>18:30, 30 դեկտեմբերի 2026ՀայաստանԱմերիաբանկն 2026թ.-ն ամփոփում է 1 միլիոն հաճախորդով</title>
-      <link>https://armenpress.am/hy/article/1269672</link>
-      <description>18:30, 30 դեկտեմբերի 2026ՀայաստանԱմերիաբանկն 2026թ.-ն ամփոփում է 1 միլիոն հաճախորդով - Read on armenpress.am.</description>
-      <guid isPermaLink="false">https://armenpress.am/hy/article/1269672</guid>
-      <enclosure url="https://armenpress.am//armenpress.am/resized/480/storage/images/articles/2026/12/30/ehrawUa0BJ2wm2ocIU4MTpi2AKScYcwG27zNahDh.webp" length="1000000" type="image/jpeg" />
-      <pubDate>Fri, 01 Jan 2027 08:57:37 -0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 17:25:33 -0000</pubDate>
     </item>
   </channel>
 </rss>
